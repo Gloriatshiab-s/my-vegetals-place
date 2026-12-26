@@ -1,0 +1,73 @@
+name: my_vegetals_place
+description: Application mobile first AgriTech et marketplace C2C pour Kinshasa.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_generative_ai: ^0.4.0 # SDK officiel Gemini
+  provider: ^6.1.2
+  fl_chart: ^0.68.0
+  intl: ^0.19.0
+  lucide_icons_flutter: ^3.1.15
+  http: ^1.7.0
+  image_picker: ^1.1.2
+  speech_to_text: 7.5.0
+  shared_preferences: ^2.2.3
+  image: ^4.1.7
+  geolocator: 13.0.2
+  sqflite: ^2.4.8
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.8
+  sqflite_common_ffi: ^2.4.8
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo_mvp.png
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/app_icon.png
+  remove_alpha_ios: true
+  adaptive_icon_background: "#F9F3E7"
+  adaptive_icon_foreground: assets/app_icon_foreground.png
+  adaptive_icon_foreground_inset: 12
+  web:
+    generate: true
+    image_path: assets/app_icon.png
+    background_color: "#F9F3E7"
+    theme_color: "#365B35"
+  windows:
+    generate: true
+    image_path: assets/app_icon.png
+    icon_size: 256
+  macos:
+    generate: true
+    image_path: assets/app_icon.png
+
+flutter_native_splash:
+  color: "#F9F3E7"
+  color_dark: "#F9F3E7"
+  image: assets/splash_logo.png
+  image_dark: assets/splash_logo.png
+  web: true
+  web_image_mode: contain
+  android_12:
+    color: "#F9F3E7"
+    color_dark: "#F9F3E7"
+    image: assets/android12_splash_logo.png
+    image_dark: assets/android12_splash_logo.png
+    icon_background_color: "#F9F3E7"
+    icon_background_color_dark: "#F9F3E7"

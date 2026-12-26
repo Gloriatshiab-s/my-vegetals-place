@@ -1,0 +1,1 @@
+Les modeles principaux sont regroupes dans lib/main.dart pour cette version livrable compacte : ParcelModel, DeviceModel, CropModel, MeasurementModel, MarketOfferModel, ChatMessageModel, UserModel et AgronomyGuideModel.
